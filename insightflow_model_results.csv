@@ -1,0 +1,4 @@
+Model,Accuracy,Accuracy (%)
+Sentiment - Logistic Regression,0.78775,78.77499999999999
+Sentiment - LSTM,0.74605,74.605
+Intent - Logistic Regression,0.8594155844155844,85.94155844155844

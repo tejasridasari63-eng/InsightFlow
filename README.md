@@ -60,6 +60,13 @@ TF-IDF and NMF are used to discover 10 topics from banking feedback.
 | Intent – Logistic Regression | 85.94% |
 
 Accuracy values are based on the test datasets used in this project.
+## Download Trained LSTM Model
+
+The trained sentiment analysis LSTM model is available in the GitHub Release.
+
+[Download sentiment_lstm.keras – InsightFlow v1.0](https://github.com/tejasridasari63-eng/InsightFlow/releases/tag/v1.0)
+
+After downloading, place the model file in the project directory where `app.py` expects it.
 
 ## Project Structure
 

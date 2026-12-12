@@ -69,20 +69,16 @@ The trained sentiment analysis LSTM model is available in the GitHub Release.
 After downloading, place the model file in the project directory where `app.py` expects it.
 
 ## Project Structure
-
-```text
 InsightFlow/
 │
 ├── app.py
 ├── README.md
 ├── insightflow_model_results.csv
 │
-└── insightflow_models/
-    ├── sentiment_lstm.keras
-    ├── sentiment_tokenizer.pkl
-    ├── sentiment_label_encoder.pkl
-    ├── intent_lr_model.pkl
-    ├── intent_tfidf.pkl
-    ├── intent_encoder.pkl
-    ├── topic_vectorizer.pkl
-    └── nmf_model.pkl
+├── sentiment_tokenizer.pkl
+├── sentiment_label_encoder.pkl
+├── intent_lr_model.pkl
+├── intent_tfidf.pkl
+├── intent_encoder.pkl
+├── topic_vectorizer.pkl
+└── nmf_model.pkl

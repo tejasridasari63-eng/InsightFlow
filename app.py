@@ -16,35 +16,35 @@ st.set_page_config(
 def load_models():
 
     sentiment_model = tf.keras.models.load_model(
-        "insightflow_models/sentiment_lstm.keras"
+        "sentiment_lstm.keras"
     )
 
     tokenizer = joblib.load(
-        "insightflow_models/sentiment_tokenizer.pkl"
+        "sentiment_tokenizer.pkl"
     )
 
     sentiment_encoder = joblib.load(
-        "insightflow_models/sentiment_label_encoder.pkl"
+        "sentiment_label_encoder.pkl"
     )
 
     intent_model = joblib.load(
-        "insightflow_models/intent_lr_model.pkl"
+        "intent_lr_model.pkl"
     )
 
     intent_tfidf = joblib.load(
-        "insightflow_models/intent_tfidf.pkl"
+        "intent_tfidf.pkl"
     )
 
     intent_encoder = joblib.load(
-        "insightflow_models/intent_encoder.pkl"
+        "intent_encoder.pkl"
     )
 
     topic_vectorizer = joblib.load(
-        "insightflow_models/topic_vectorizer.pkl"
+        "topic_vectorizer.pkl"
     )
 
     nmf_model = joblib.load(
-        "insightflow_models/nmf_model.pkl"
+        "nmf_model.pkl"
     )
 
     return (
